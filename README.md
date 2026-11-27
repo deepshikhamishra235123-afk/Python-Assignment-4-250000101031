@@ -3,8 +3,8 @@
 ## Functions and Modules
 
 ### Student Academic Details
-- **Student Name:** DEEPESH JOSHI
-- **Roll Number:** 250000101030
+- **Student Name:** DEEPSHIKHA MISHRA
+- **Roll Number:** 250000101031
 - **Branch:** Computer Science Engineering (CSE)
 - **Faculty:** Faculty of Technology, Dehradun
 - **University:** Veer Madho Singh Bhandari Uttarakhand Technical University
@@ -109,7 +109,7 @@ Python-Assignment-4-250000101030/
 Navigate to this repository folder and execute any question file using Python 3:
 
 ```bash
-cd Python-Assignment-4-250000101030
+cd Python-Assignment-4-250000101031
 python3 Q01.py
 ```
 
